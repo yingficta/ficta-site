@@ -39,9 +39,11 @@ export function Product() {
               <span className="text-primary">of stories</span>
             </h1>
             <p className="text-muted-foreground">
-              Inspired by how children learn to write, the app &ldquo;shows, not tells&rdquo; —
-              through playful models like one sentence at a time or build a character.
-              Let kids lead, and let AI assist.
+              It&rsquo;s like writing with a friend, who &mdash;
+              <br /><br />
+              sees what you&rsquo;re trying to say,<br />
+              helps you say it a little better,<br />
+              and makes the story more fun along the way.
             </p>
 
             <a
