@@ -11,7 +11,7 @@ export default function TeamPage() {
       <div className="fixed top-8 left-8 z-40">
         <Link href="/" className="group block cursor-pointer">
           <img
-            src="/images/ficta-logo.png"
+            src="/images/ficta-logo-v2.png"
             alt="Ficta"
             className="h-20 w-auto transition-transform duration-300 group-hover:scale-105"
           />
