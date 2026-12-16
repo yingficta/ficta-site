@@ -13,7 +13,7 @@ export default function PolicyPage() {
           <img
             src="/images/ficta-logo.png"
             alt="Ficta"
-            className="h-12 w-auto rounded-md shadow-sm transition-transform duration-300 group-hover:scale-105"
+            className="h-20 w-auto transition-transform duration-300 group-hover:scale-105"
           />
         </Link>
       </div>
